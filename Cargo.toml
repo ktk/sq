@@ -1,6 +1,6 @@
 [package]
 name = "zazuko-sq"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "Fast SPARQL client for a QLever endpoint — auto-prefixes, readable output, built-ins. The endpoint companion to sop/rvv."
 license = "Apache-2.0"
